@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chương 2: Lịch sử Phát triển Lý thuyết Quản trị — Trọng tâm Tiếp cận Định lượng (HUB)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-3d" aria-hidden="true"></canvas>
+  <div class="bg-vignette" aria-hidden="true"></div>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <main id="viewport">
+    <div id="stage">
+
+      <!-- ===============================================================
+           SLIDE 01: TRANG BÌA
+           =============================================================== -->
+      <section class="slide slide-cover is-active" data-title="Trang bìa: Chương 2 & Tiếp cận Định lượng">
+        <div class="cover-hero">
+          <div class="cover-badge">KHOA QUẢN TRỊ KINH DOANH • ĐẠI HỌC NGÂN HÀNG TP.HCM (HUB)</div>
+          <h1 class="cover-title">
+            CHƯƠNG 2: <span>LỊCH SỬ PHÁT TRIỂN<br />LÝ THUYẾT QUẢN TRỊ</span>
+          </h1>
+          <div class="cover-focus-box">
+            <span>Trọng tâm: Trường phái Tiếp cận Định lượng (Quantitative Perspectives)</span>
+          </div>
+          <p class="cover-meta">Môn học: Quản trị học • Trình bày trực quan 16:9 chuẩn giảng đường</p>
+
+          <div class="cover-agenda">
+            <div class="glass-card compact accent-amber">
+              <div class="card-title amber">Phần I • Slide 02 – 03</div>
+              <p class="card-text">Bức tranh lịch sử quản trị &amp; Cầu nối dẫn tới Tiếp cận Định lượng</p>
+            </div>
+            <div class="glass-card compact accent-cyan">
+              <div class="card-title cyan">Phần II • Slide 04 – 09</div>
+              <p class="card-text">Chuyên sâu: Bối cảnh, Bản chất, Khoa học quản lý, Vận hành &amp; Kỷ nguyên số</p>
+            </div>
+            <div class="glass-card compact accent-emerald">
+              <div class="card-title emerald">Phần III • Slide 10 – 12</div>
+              <p class="card-text">Hệ thống – Tình huống, Tích hợp – Nhật Bản (Thuyết Z, Kaizen) &amp; Thảo luận</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 02: BỨC TRANH TOÀN CẢNH LỊCH SỬ QUẢN TRỊ
+           =============================================================== -->
+      <section class="slide" data-title="Bức tranh toàn cảnh Lịch sử Quản trị">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill amber">Phần I • Tổng quan Tiến trình Lịch sử</span>
+            <h2 class="slide-title">Bức tranh Toàn cảnh <span class="accent-amber">Lịch sử Quản trị</span></h2>
+          </div>
+          <div class="slide-tag-right">4 Cột mốc lớn</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="timeline-stage">
+            <div class="timeline-rail"></div>
+
+            <article class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="timeline-era">1. Bối cảnh Sơ khai</div>
+              <div class="card-title">Tiền đề Thực tiễn</div>
+              <ul class="bullet-list amber">
+                <li><strong>Kim tự tháp Ai Cập (3000–2500 TCN):</strong> &gt;100.000 công nhân trong 20 năm; đòi hỏi lập kế hoạch, tổ chức, kiểm soát.</li>
+                <li><strong>Cách mạng Công nghiệp (1780–1850):</strong> Ra đời nhà máy lớn, chuyên môn hóa &amp; phân cấp quản lý.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-dot" style="background: var(--cyan-light); box-shadow: 0 0 18px var(--cyan);"></div>
+              <div class="timeline-era" style="color: var(--cyan-light);">2. Trường phái Cổ điển</div>
+              <div class="card-title">Hiệu suất &amp; Cấu trúc</div>
+              <ul class="bullet-list">
+                <li><strong>Quản trị khoa học:</strong> F. Taylor (4 nguyên tắc, 1911), Frank &amp; Lillian Gilbreth (18 Therbligs), Henry Gantt (Biểu đồ Gantt).</li>
+                <li><strong>Quản trị hành chính:</strong> Henri Fayol (14 nguyên tắc), Max Weber (Quản trị quan liêu).</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-dot" style="background: var(--emerald-light); box-shadow: 0 0 18px var(--emerald);"></div>
+              <div class="timeline-era" style="color: var(--emerald-light);">3. Trường phái Hành vi</div>
+              <div class="card-title">Tâm lý &amp; Con người</div>
+              <ul class="bullet-list emerald">
+                <li><strong>Elton Mayo (Hawthorne):</strong> Sự quan tâm của quản trị &amp; chuẩn mực nhóm tác động mạnh đến năng suất.</li>
+                <li><strong>Abraham Maslow:</strong> Tháp 5 bậc nhu cầu (1943).</li>
+                <li><strong>Douglas McGregor:</strong> Thuyết X (bi quan) &amp; Thuyết Y (lạc quan).</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-dot" style="background: var(--violet-light); box-shadow: 0 0 18px var(--violet-light);"></div>
+              <div class="timeline-era" style="color: var(--violet-light);">4. Định lượng &amp; Đương đại</div>
+              <div class="card-title">Mô hình &amp; Tích hợp</div>
+              <ul class="bullet-list">
+                <li><strong>Tiếp cận Định lượng:</strong> Mô hình toán học, thống kê &amp; máy tính tối ưu hóa quyết định.</li>
+                <li><strong>Hệ thống &amp; Tình huống:</strong> Hệ thống mở, thích nghi linh hoạt.</li>
+                <li><strong>Quản trị Nhật Bản:</strong> Thuyết Z (Ouchi), Triết lý Kaizen 5S.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="callout-bar amber">
+            <span>Nhận định cốt lõi:</span>
+            <span>Khoa học quản trị phát triển theo dòng chảy kế thừa liên tục — mỗi trường phái ra đời nhằm giải quyết bài toán mà giai đoạn trước để ngỏ.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 03: CẦU NỐI DẪN TỚI TIẾP CẬN ĐỊNH LƯỢNG
+           =============================================================== -->
+      <section class="slide" data-title="Cầu nối dẫn tới Tiếp cận Định lượng">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill amber">Phần I • Bước chuyển Tư duy</span>
+            <h2 class="slide-title">Cầu nối dẫn tới <span class="accent-cyan">Tiếp cận Định lượng</span></h2>
+          </div>
+          <div class="slide-tag-right">Vì sao phải định lượng?</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-2">
+            <div class="glass-card accent-amber">
+              <div class="card-title amber">Hạn chế của Trường phái Cổ điển</div>
+              <ul class="bullet-list amber">
+                <li><strong>Tư duy "cơ học":</strong> Xem tổ chức như một cỗ máy và người lao động như những bánh răng bên trong.</li>
+                <li><strong>Phạm vi hẹp:</strong> Tập trung tiêu chuẩn hóa thao tác cá nhân hoặc quy tắc hành chính cứng nhắc.</li>
+                <li><strong>Thiếu công cụ biến số lớn:</strong> Chưa có mô hình toán học giải bài toán phân bổ nguồn lực quy mô lớn, đa ràng buộc.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card accent-emerald">
+              <div class="card-title emerald">Hạn chế của Trường phái Hành vi</div>
+              <ul class="bullet-list emerald">
+                <li><strong>Khó đo lường chính xác:</strong> Tâm lý, thái độ và động lực nhóm rất phức tạp, không dễ quy đổi thành con số.</li>
+                <li><strong>Tính dự báo thấp:</strong> Hành vi cá nhân biến đổi theo hoàn cảnh, khó dự đoán chính xác bằng cảm tính.</li>
+                <li><strong>Thiếu công thức tối ưu:</strong> Không trả lời được bài toán tồn kho, vận tải, chi phí hay lịch trình tối ưu.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="glass-card accent-cyan">
+            <div class="card-title cyan">Nhu cầu Tất yếu của Thực tiễn Quản trị</div>
+            <p class="card-text">
+              Khi quy mô tổ chức phình to và chuỗi cung ứng ngày càng phức tạp, nhà quản trị cần một
+              <strong>công cụ tính toán chính xác, khách quan</strong> dựa trên <strong>toán học, thống kê và máy tính</strong>
+              để tối ưu hóa nguồn lực hữu hạn và nâng cao chất lượng ra quyết định.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 04: BỐI CẢNH RA ĐỜI TIẾP CẬN ĐỊNH LƯỢNG
+           =============================================================== -->
+      <section class="slide" data-title="Bối cảnh ra đời Tiếp cận Định lượng">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill">Phần II • Trọng tâm: Quản trị Định lượng</span>
+            <h2 class="slide-title">Bối cảnh Ra đời <span class="accent-amber">Tiếp cận Định lượng</span></h2>
+          </div>
+          <div class="slide-tag-right">Trường phái thứ ba</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-2">
+            <div class="glass-card accent-amber">
+              <div class="pill-row">
+                <span class="tag-pill amber">Giai đoạn 1 • Thế chiến thứ II (1939–1945)</span>
+              </div>
+              <div class="card-title amber">Khởi nguồn từ Bài toán Quân sự</div>
+              <ul class="bullet-list amber">
+                <li>Chính phủ và các nhà khoa học tại <strong>Anh và Hoa Kỳ</strong> hợp tác hỗ trợ quân đội triển khai nguồn lực hiệu quả nhất.</li>
+                <li>Áp dụng <strong>phương pháp toán học &amp; thống kê</strong> để giải quyết các bài toán hậu cần phức tạp trong chiến tranh:</li>
+                <li>Tối ưu hóa <strong>cung ứng thiết bị, đạn dược</strong> và tính toán <strong>tuyến đường tàu ngầm</strong> tránh tổn thất.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card accent-cyan">
+              <div class="pill-row">
+                <span class="tag-pill cyan">Giai đoạn 2 • Hậu Thế chiến II</span>
+              </div>
+              <div class="card-title cyan">Chuyển giao vào Doanh nghiệp Lớn</div>
+              <ul class="bullet-list">
+                <li>Sau chiến tranh, các tập đoàn công nghiệp hàng đầu như <strong>DuPont</strong> và <strong>General Electric (GE)</strong> tiên phong ứng dụng kỹ thuật này.</li>
+                <li><strong>Bài toán triển khai nhân viên:</strong> Bố trí ca kíp và nguồn nhân lực tối ưu.</li>
+                <li><strong>Chọn vị trí nhà máy &amp; kho hàng:</strong> Giảm thiểu chi phí vận chuyển và lưu kho.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout-bar">
+            <span>Khái niệm tổng quát:</span>
+            <span>Tiếp cận Định lượng (Quantitative Perspectives) là trường phái quản lý chính thứ ba — áp dụng trực tiếp các kỹ thuật toán học và định lượng vào quản trị.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 05: BẢN CHẤT & ĐẶC TRƯNG CỐT LÕI
+           =============================================================== -->
+      <section class="slide" data-title="Bản chất & Đặc trưng cốt lõi">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill">Phần II • Trọng tâm: Quản trị Định lượng</span>
+            <h2 class="slide-title">Bản chất &amp; <span class="accent-cyan">3 Trụ cột Cốt lõi</span></h2>
+          </div>
+          <div class="slide-tag-right">Tư duy Kinh tế – Kỹ thuật</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3">
+            <article class="glass-card accent-amber">
+              <div class="pillar-num">01</div>
+              <div class="card-title amber">Hiệu quả Chi phí &amp; Ra quyết định</div>
+              <p class="card-text">
+                Tập trung vào tính <strong>hiệu quả chi phí</strong> và <strong>hiệu quả hoạt động</strong>, giúp nhà quản trị lựa chọn phương án tối ưu dựa trên dữ liệu định lượng thay vì cảm tính.
+              </p>
+            </article>
+
+            <article class="glass-card accent-cyan">
+              <div class="pillar-num cyan">02</div>
+              <div class="card-title cyan">Xây dựng Mô hình Toán học</div>
+              <p class="card-text">
+                Biểu diễn hệ thống, quy trình hoặc mối quan hệ kinh doanh phức tạp thành <strong>mô hình toán học</strong> với các biến số, hàm mục tiêu và điều kiện ràng buộc rõ ràng.
+              </p>
+            </article>
+
+            <article class="glass-card accent-emerald">
+              <div class="pillar-num emerald">03</div>
+              <div class="card-title emerald">Máy tính làm Công cụ Xử lý</div>
+              <p class="card-text">
+                Sử dụng <strong>máy tính và phần mềm</strong> để tính toán, mô phỏng và xử lý khối lượng dữ liệu khổng lồ, chú trọng khía cạnh <strong>Kinh tế – Kỹ thuật</strong>.
+              </p>
+            </article>
+          </div>
+
+          <div class="callout-bar amber">
+            <span>2 Nhánh Chính của Tiếp cận Định lượng:</span>
+            <span>(1) <strong>Khoa học quản lý</strong> (Management Science) &amp; (2) <strong>Quản trị vận hành</strong> (Operations Management)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 06: NHÁNH 1 - KHOA HỌC QUẢN LÝ (MANAGEMENT SCIENCE)
+           =============================================================== -->
+      <section class="slide" data-title="Nhánh 1: Khoa học Quản lý (Management Science)">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill">Phần II • Nhánh 1 của Định lượng</span>
+            <h2 class="slide-title">Khoa học Quản lý <span class="accent-amber">(Management Science)</span></h2>
+          </div>
+          <div class="slide-tag-right">Mô hình hóa Toán học</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="callout-bar amber">
+            <span>Lưu ý quan trọng:</span>
+            <span>Không nhầm lẫn <strong>Khoa học quản lý (Management Science)</strong> với lý thuyết <strong>Quản trị theo khoa học (Scientific Management)</strong> của F. Taylor!</span>
+          </div>
+
+          <div class="grid-2-weighted">
+            <div class="glass-card accent-cyan">
+              <div class="card-title cyan">Bản chất &amp; Cơ chế Hoạt động</div>
+              <ul class="bullet-list">
+                <li>Tập trung đặc biệt vào việc <strong>phát triển các mô hình toán học</strong> ở trình độ chuyên sâu.</li>
+                <li><strong>Mô hình toán học</strong> là sự đại diện đơn giản hóa của một hệ thống, quá trình hoặc mối quan hệ thực tế.</li>
+                <li>Song hành với sự bùng nổ của <strong>công nghệ thông tin</strong>, các thuật toán khoa học quản lý ngày càng tinh vi và chính xác.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card accent-amber">
+              <div class="card-title amber">Ví dụ Thực tiễn Điển hình</div>
+              <div class="example-item">
+                <div class="example-brand">Detroit Edison (Ngành Điện lực)</div>
+                <p class="card-text">Sử dụng mô hình toán học để tìm <strong>lộ trình tối ưu nhất</strong> định tuyến các đội sửa chữa lưu động trong thời gian mất điện.</p>
+              </div>
+              <div class="example-item">
+                <div class="example-brand">Citizens Bank (New England)</div>
+                <p class="card-text">Dùng mô hình toán tính chính xác <strong>số lượng giao dịch viên cần túc trực</strong> tại mỗi chi nhánh theo từng khung giờ trong ngày.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 07: NHÁNH 2 - QUẢN TRỊ VẬN HÀNH (OPERATIONS MANAGEMENT)
+           =============================================================== -->
+      <section class="slide" data-title="Nhánh 2: Quản trị Vận hành (Operations Management)">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill">Phần II • Nhánh 2 của Định lượng</span>
+            <h2 class="slide-title">Quản trị Vận hành <span class="accent-cyan">(Operations Management)</span></h2>
+          </div>
+          <div class="slide-tag-right">Tối ưu Sản xuất &amp; Dịch vụ</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-2">
+            <div class="glass-card accent-cyan">
+              <div class="card-title cyan">Bản chất &amp; Kỹ thuật Tiêu biểu</div>
+              <ul class="bullet-list">
+                <li><strong>Mục tiêu:</strong> Giúp tổ chức sản xuất sản phẩm hoặc cung ứng dịch vụ <strong>hiệu quả hơn</strong>.</li>
+                <li>Sử dụng toán học &amp; thống kê ở mức độ <strong>đơn giản, thực tiễn hơn</strong> so với Khoa học quản lý.</li>
+                <li><strong>Ứng dụng rộng:</strong> Sản xuất, vật tư, kho bãi, tài chính, tiếp thị và nhân sự.</li>
+              </ul>
+              <div class="pill-row" style="margin-top: auto;">
+                <span class="tag-pill cyan">Lý thuyết xếp hàng (Queuing)</span>
+                <span class="tag-pill cyan">Phân tích hòa vốn</span>
+                <span class="tag-pill amber">Mô phỏng (Simulation)</span>
+                <span class="tag-pill amber">Lập trình tuyến tính</span>
+              </div>
+            </div>
+
+            <div class="glass-card accent-amber">
+              <div class="card-title amber">3 Case Study Thực tế Nổi bật</div>
+              <div class="example-item">
+                <div class="example-brand">Unilever &amp; Home Depot</div>
+                <p class="card-text">Quản lý hàng tồn kho: cân bằng chi phí lưu kho và chi phí đặt hàng để xác định <strong>số lượng đặt hàng tối ưu</strong>.</p>
+              </div>
+              <div class="example-item">
+                <div class="example-brand">United Airlines</div>
+                <p class="card-text">Ứng dụng <strong>lập trình tuyến tính</strong> để tối ưu hóa kế hoạch và lịch trình các chuyến bay.</p>
+              </div>
+              <div class="example-item">
+                <div class="example-brand">General Instrument</div>
+                <p class="card-text">Lập kế hoạch sản xuất chi tiết loại dụng cụ nào cần chế tạo vào từng thời điểm khác nhau.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 08: QUẢN TRỊ ĐỊNH LƯỢNG TRONG KỶ NGUYÊN SỐ
+           =============================================================== -->
+      <section class="slide" data-title="Quản trị Định lượng trong Kỷ nguyên Số">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill">Phần II • Mở rộng Hiện đại</span>
+            <h2 class="slide-title">Quản trị Định lượng trong <span class="accent-amber">Kỷ nguyên Số</span></h2>
+          </div>
+          <div class="slide-tag-right">Từ Mô hình Toán tới Hệ sinh thái Dữ liệu</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3">
+            <article class="glass-card accent-cyan">
+              <div class="pillar-num cyan">SCM</div>
+              <div class="card-title cyan">Logistics &amp; Chuỗi cung ứng</div>
+              <p class="card-text">
+                <strong>Logistics &amp; Supply Chain Management:</strong> Nâng cấp bài toán vận tải – tồn kho thành mạng lưới tối ưu dòng nguyên vật liệu, sản xuất và phân phối toàn cầu.
+              </p>
+            </article>
+
+            <article class="glass-card accent-amber">
+              <div class="pillar-num">ERP</div>
+              <div class="card-title amber">Hoạch định Nguồn lực DN</div>
+              <p class="card-text">
+                <strong>Enterprise Resources Planning (ERP):</strong> Tích hợp toàn bộ dữ liệu tài chính, kế toán, sản xuất, nhân sự vào một hệ thống phần mềm thống nhất thời gian thực.
+              </p>
+            </article>
+
+            <article class="glass-card accent-emerald">
+              <div class="pillar-num emerald">DATA</div>
+              <div class="card-title emerald">Xu thế Dữ liệu Mới</div>
+              <ul class="bullet-list emerald">
+                <li><strong>Internet of Things (IoT):</strong> Cảm biến kết nối thu thập dữ liệu vận hành tức thời.</li>
+                <li><strong>Big Data:</strong> Phân tích dữ liệu khổng lồ hỗ trợ dự báo.</li>
+                <li><strong>Social Network Data Mining:</strong> Khai phá dữ liệu mạng xã hội thấu hiểu hành vi khách hàng.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="callout-bar">
+            <span>Bước tiến công nghệ:</span>
+            <span>Sự kết hợp giữa mô hình định lượng cổ điển với <strong>IoT – Big Data – ERP</strong> giúp rút ngắn chu kỳ ra quyết định từ nhiều tuần xuống thời gian thực.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 09: ĐÁNH GIÁ ƯU ĐIỂM & HẠN CHẾ
+           =============================================================== -->
+      <section class="slide" data-title="Đánh giá: Ưu điểm & Hạn chế">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill">Phần II • Tổng kết Đánh giá Định lượng</span>
+            <h2 class="slide-title">Đánh giá: <span class="accent-emerald">Ưu điểm</span> &amp; <span class="accent-amber">Hạn chế</span></h2>
+          </div>
+          <div class="slide-tag-right">Góc nhìn Phản biện</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="glass-card">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width: 24%;">Tiêu chí đánh giá</th>
+                  <th style="width: 38%; color: var(--emerald-light);">Ưu điểm nổi bật</th>
+                  <th style="width: 38%; color: var(--rose-light);">Hạn chế cần khắc phục</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="font-weight: 700; color: var(--cyan-light);">Công cụ &amp; Độ chính xác</td>
+                  <td>Cung cấp hệ thống công cụ ra quyết định và quy trình chuẩn xác, giảm thiểu sai sót do cảm tính chủ quan.</td>
+                  <td>Các mô hình toán học dựa trên giả định đơn giản hóa, đôi khi tách rời thực tế thị trường biến động nhanh.</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: 700; color: var(--cyan-light);">Chức năng áp dụng</td>
+                  <td>Đặc biệt hữu ích trong chức năng <strong>Hoạch định</strong> (dự báo, lập lịch) và <strong>Kiểm soát</strong> (đo lường, tồn kho, tài chính).</td>
+                  <td>Ít hiệu quả trực tiếp trong chức năng <strong>Lãnh đạo</strong>, truyền cảm hứng hay xây dựng văn hóa tổ chức.</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: 700; color: var(--cyan-light);">Yếu tố Con người</td>
+                  <td>Tối ưu hóa phân bổ ca kíp, nhân sự và định lượng năng suất lao động minh bạch.</td>
+                  <td><strong>Không thể định lượng hóa hoàn toàn</strong> tâm lý, cảm xúc, thái độ, đạo đức và hành vi phức tạp của con người.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout-bar emerald">
+            <span>Kết luận chuyên môn:</span>
+            <span>Quản trị Định lượng là công cụ hỗ trợ ra quyết định sắc bén, nhưng <strong>không thể thay thế</strong> tư duy chiến lược và nghệ thuật lãnh đạo con người.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 10: MỞ RỘNG ĐƯƠNG ĐẠI - HỆ THỐNG & TÌNH HUỐNG
+           =============================================================== -->
+      <section class="slide" data-title="Mở rộng Đương đại: Hệ thống & Tình huống">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill emerald">Phần III • Mảnh ghép Bổ trợ Đương đại</span>
+            <h2 class="slide-title">Quan điểm <span class="accent-cyan">Hệ thống</span> &amp; <span class="accent-amber">Tình huống</span></h2>
+          </div>
+          <div class="slide-tag-right">Bổ sung cho Định lượng</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-2">
+            <div class="glass-card accent-cyan">
+              <div class="card-title cyan">1. Quan điểm Hệ thống (System Perspective)</div>
+              <p class="card-text">
+                Xem tổ chức là một <strong>hệ thống mở</strong> tương tác năng động với môi trường bên ngoài qua 4 yếu tố:
+              </p>
+              <div class="pill-row">
+                <span class="tag-pill cyan">Đầu vào</span>
+                <span class="tag-pill">→ Chuyển hóa →</span>
+                <span class="tag-pill cyan">Đầu ra</span>
+                <span class="tag-pill amber">→ Phản hồi</span>
+              </div>
+              <ul class="bullet-list">
+                <li><strong>Sức mạnh tổng hợp (Synergy):</strong> Các hệ thống con phối hợp tạo giá trị lớn hơn làm riêng lẻ (<em>VD: Walt Disney kết hợp phim, công viên, truyền hình</em>).</li>
+                <li><strong>Chống Độ hỗn loạn (Entropy):</strong> Liên tục cập nhật phản hồi môi trường để tránh suy thoái.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card accent-amber">
+              <div class="card-title amber">2. Quan điểm Tình huống (Contingency)</div>
+              <p class="card-text">
+                Không có lý thuyết phổ quát đúng cho mọi tổ chức. Hành vi quản trị thích hợp phụ thuộc vào <strong>các biến tình huống</strong>:
+              </p>
+              <ul class="bullet-list amber">
+                <li>Quy mô tổ chức &amp; Tính đều đặn của quy trình công nghệ.</li>
+                <li>Tính bất định của môi trường &amp; Sự khác biệt cá nhân.</li>
+              </ul>
+              <div class="example-item" style="margin-top: auto;">
+                <div class="example-brand">Ví dụ: Cisco Systems (2001)</div>
+                <p class="card-text">Sau khủng hoảng công nghệ 2001 (cổ phiếu giảm 86%), CEO John Chambers chuyển từ phong cách <strong>chuyên quyền</strong> sang <strong>dân chủ</strong> để thích nghi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 11: TRƯỜNG PHÁI TÍCH HỢP & QUẢN TRỊ NHẬT BẢN
+           =============================================================== -->
+      <section class="slide" data-title="Trường phái Tích hợp & Quản trị Nhật Bản">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill emerald">Phần III • Tích hợp &amp; Thực tiễn Á Đông</span>
+            <h2 class="slide-title">Trường phái <span class="accent-cyan">Tích hợp</span> &amp; <span class="accent-amber">Quản trị Nhật Bản</span></h2>
+          </div>
+          <div class="slide-tag-right">Kế thừa &amp; Cải tiến</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-2-weighted">
+            <div class="glass-card accent-cyan">
+              <div class="card-title cyan">Trường phái Tích hợp trong Quản trị</div>
+              <p class="card-text">
+                Hội tụ tinh hoa từ <strong>Lý thuyết Cổ điển + Hành vi + Hệ thống &amp; Định lượng</strong> thành hai hướng tiếp cận thực hành:
+              </p>
+              <ul class="bullet-list">
+                <li><strong>Quản trị quá trình (Management Process):</strong> Quản trị là tiến trình liên tục gồm <em>Hoạch định – Tổ chức – Lãnh đạo – Kiểm soát</em> nhằm đạt mục tiêu với hao tốn nguồn lực nhỏ nhất.</li>
+                <li><strong>Tiếp cận ngẫu nhiên:</strong> Căn cứ điều kiện Z cụ thể để phối hợp linh hoạt các kỹ thuật quản trị phù hợp.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card accent-amber">
+              <div class="card-title amber">Điểm sáng Quản trị Nhật Bản</div>
+              <ul class="bullet-list amber">
+                <li><strong>Thuyết Z (William Ouchi, 1978):</strong> Kết hợp kỷ luật năng suất phương Tây với sự gắn bó lâu dài, đồng thuận và thỏa mãn tinh thần nhân viên.</li>
+                <li><strong>Triết lý Kaizen ("Cải tiến liên tục"):</strong> Thay đổi tích cực mỗi ngày ở mọi cấp độ.</li>
+              </ul>
+              <div class="kaizen-5s" style="margin-top: auto;">
+                <div class="s5-box"><span class="s5-code">S1</span><span class="s5-label">Sàng lọc</span></div>
+                <div class="s5-box"><span class="s5-code">S2</span><span class="s5-label">Sắp xếp</span></div>
+                <div class="s5-box"><span class="s5-code">S3</span><span class="s5-label">Sạch sẽ</span></div>
+                <div class="s5-box"><span class="s5-code">S4</span><span class="s5-label">Săn sóc</span></div>
+                <div class="s5-box"><span class="s5-code">S5</span><span class="s5-label">Sẵn sàng</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 12: TỔNG KẾT CHƯƠNG 2 & CÂU HỎI THẢO LUẬN
+           =============================================================== -->
+      <section class="slide" data-title="Tổng kết Chương 2 & Câu hỏi Thảo luận">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="chapter-pill emerald">Phần III • Tổng kết &amp; Tương tác Lớp</span>
+            <h2 class="slide-title">Tổng kết Chương 2 &amp; <span class="accent-amber">Thảo luận Tình huống</span></h2>
+          </div>
+          <div class="slide-tag-right">Bấm vào câu hỏi để xem gợi ý</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="callout-bar">
+            <span>Thông điệp chốt:</span>
+            <span>"Khoa học quản trị là dòng chảy kế thừa liên tục — Kết hợp <strong>công cụ định lượng sắc bén</strong> với <strong>yếu tố con người</strong> để làm chủ môi trường biến động."</span>
+          </div>
+
+          <div class="discussion-grid">
+            <article class="quiz-card" data-quiz>
+              <div class="pill-row"><span class="tag-pill amber">Câu hỏi 01 • Khái niệm</span></div>
+              <div class="quiz-q">
+                Phân biệt <em>Khoa học quản lý (Management Science)</em> với <em>Quản trị theo khoa học (Scientific Management)</em>?
+              </div>
+              <div class="quiz-prompt-hint">Bấm để hiện gợi ý trả lời →</div>
+              <div class="quiz-answer">
+                <strong>Gợi ý:</strong> Quản trị khoa học (Taylor, 1911) tập trung tối ưu thao tác &amp; năng suất cá nhân công nhân. Khoa học quản lý (sau WWII) xây dựng <strong>mô hình toán học &amp; máy tính</strong> để hỗ trợ ra quyết định cho toàn hệ thống.
+              </div>
+            </article>
+
+            <article class="quiz-card" data-quiz>
+              <div class="pill-row"><span class="tag-pill cyan">Câu hỏi 02 • Ứng dụng Ngân hàng</span></div>
+              <div class="quiz-q">
+                Một ngân hàng thương mại (như Citizens Bank) có thể ứng dụng Tiếp cận Định lượng vào những nghiệp vụ nào?
+              </div>
+              <div class="quiz-prompt-hint">Bấm để hiện gợi ý trả lời →</div>
+              <div class="quiz-answer">
+                <strong>Gợi ý:</strong> Dự báo lưu lượng khách &amp; bố trí giao dịch viên (Lý thuyết xếp hàng), tiếp quỹ ATM tối ưu (Mô hình định tuyến), chấm điểm tín dụng &amp; phát hiện gian lận bằng Big Data.
+              </div>
+            </article>
+
+            <article class="quiz-card" data-quiz>
+              <div class="pill-row"><span class="tag-pill emerald">Câu hỏi 03 • Tư duy Tích hợp</span></div>
+              <div class="quiz-q">
+                Vì sao doanh nghiệp hiện đại không thể chỉ dựa thuần túy vào mô hình định lượng để điều hành?
+              </div>
+              <div class="quiz-prompt-hint">Bấm để hiện gợi ý trả lời →</div>
+              <div class="quiz-answer">
+                <strong>Gợi ý:</strong> Vì mô hình toán không đo hết tâm lý, động lực, sáng tạo của con người (Hành vi) và bối cảnh biến động bên ngoài (Hệ thống mở &amp; Tình huống). Cần tích hợp cả con người lẫn dữ liệu!
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- HUD Controls -->
+  <nav class="hud-bar" aria-label="Điều khiển bài thuyết trình">
+    <button class="hud-btn" id="btn-prev" title="Slide trước (Mũi tên Trái)">← Trước</button>
+    <button class="hud-btn hud-counter" id="btn-overview" title="Chọn nhanh slide (Phím G)">
+      <span id="slide-counter">01 / 12</span>
+    </button>
+    <button class="hud-btn" id="btn-next" title="Slide tiếp theo (Mũi tên Phải / Space)">Tiếp →</button>
+    <div class="hud-divider"></div>
+    <button class="hud-btn" id="btn-print" title="Xuất / In PDF (Phím P)">In PDF (P)</button>
+    <button class="hud-btn" id="btn-fullscreen" title="Toàn màn hình (F11)">Toàn màn hình</button>
+  </nav>
+
+  <!-- Quick Slide Selector Modal -->
+  <div class="overview-modal" id="overview-modal" role="dialog" aria-modal="true" aria-label="Chọn nhanh slide">
+    <div class="overview-header">
+      <div class="overview-title">Danh sách 12 Slide — Chương 2: Quản trị Định lượng (HUB)</div>
+      <button class="hud-btn" id="btn-close-overview">Đóng (Esc)</button>
+    </div>
+    <div class="overview-grid" id="overview-grid"></div>
+  </div>
+
+  <!-- Three.js & GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="scene3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
